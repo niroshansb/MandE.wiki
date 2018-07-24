@@ -23,4 +23,4 @@ We can then install the Postgres package and a -contrib package that adds some a
 
 Now that our software is installed, we can go over how it works and how it may be different from similar database management systems you may have used.
 
-
+not finish working on this.....
